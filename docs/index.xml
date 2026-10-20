@@ -226,7 +226,7 @@ Assessment details and course policies will be posted in the syllabus.
 &lt;h3 id=&#34;unit-3-customer-choice-and-assortment&#34;&gt;Unit 3: Customer Choice and Assortment&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Lecture 15 — Oct. 15 (planned):&lt;/strong&gt; The Spiral-Down Effect
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 15 — Oct. 15 (planned):&lt;/strong&gt; The Spiral-Down Effect&lt;/p&gt;
 
 &lt;ul&gt;
 &lt;li&gt;Topics: how booking controls change observed sales, why independent-demand forecasts can become biased, and how repeated forecasting and optimization produce a self-reinforcing downward spiral&lt;/li&gt;
@@ -238,10 +238,29 @@ Assessment details and course policies will be posted in the syllabus.
 &lt;li&gt;Cooper, Homem-de-Mello, and Kleywegt (2006), “Models of the Spiral-Down Effect in Revenue Management” &lt;a href=&#34;https://pubsonline.informs.org/doi/abs/10.1287/opre.1060.0304&#34; target=&#34;_blank&#34;&gt;[paper]&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
-&lt;/ul&gt;
 
-&lt;p&gt;Choice models and assortment optimization follow the Spiral-Down discussion;
-their meeting dates will be updated after Lecture 15.&lt;/p&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 16 — Oct. 20:&lt;/strong&gt; Customer Choice: Luce&amp;rsquo;s Axiom, MNL, and Random Utility&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture16.pdf&#34;&gt;[Lec 16]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;T&amp;amp;vR, §7.2.2 (especially MNL in §7.2.2.3) &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15564919&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15564919&#34; target=&#34;_blank&#34;&gt;T&amp;amp;vR&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 17 — Oct. 22:&lt;/strong&gt; Assortment Optimization: Revenue Ordering and Beyond&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture17.pdf&#34;&gt;[Lec 17]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Berbeglia–Joret (2017) &lt;a href=&#34;https://doi.org/10.1145/3033274.3084084&#34; target=&#34;_blank&#34;&gt;[paper]&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;
 
 &lt;!--
 *   **Upcoming:** Choice models, substitution, and MNL assortment optimization

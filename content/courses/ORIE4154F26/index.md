@@ -13,7 +13,7 @@ authors:
 tags:
 categories:
 date: "2026-08-24T00:00:00Z"
-lastmod: "2026-10-16T00:00:00Z"
+lastmod: "2026-10-20T00:00:00Z"
 featured: false
 draft: false
 
@@ -80,6 +80,7 @@ Selected course notes and papers will supplement these references, particularly 
 [Bayesian Prophet]: https://arxiv.org/abs/1901.05028
 [Good Prophets]: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3479189
 [Spiral-Down]: https://pubsonline.informs.org/doi/abs/10.1287/opre.1060.0304
+[Berbeglia–Joret]: https://doi.org/10.1145/3033274.3084084
 [Bulow–Klemperer]: https://www.gsb.stanford.edu/faculty-research/publications/auctions-vs-negotiations
 [Roughgarden Multi-Parameter]: https://timroughgarden.org/w14/l/l38.pdf
 [Akerlof]: https://academic.oup.com/qje/article-abstract/84/3/488/1896241
@@ -182,8 +183,15 @@ The plan below is tentative. Topics, dates, and the division between lectures ma
     * Suggested Reading:
         * Cooper, Homem-de-Mello, and Kleywegt (2006), “Models of the Spiral-Down Effect in Revenue Management” [[paper]][Spiral-Down]
 
-Choice models and assortment optimization follow the Spiral-Down discussion;
-their meeting dates will be updated after Lecture 15.
+*   **Lecture 16 — Oct. 20:** Customer Choice: Luce's Axiom, MNL, and Random Utility
+    * Lecture notes: [[Lec 16]](/docs/ORIE4154F26/files/ORIE4154_Lecture16.pdf)
+    * Suggested Reading:
+        * T&vR, §7.2.2 (especially MNL in §7.2.2.3) [[T&vR]][T&vR]
+
+*   **Lecture 17 — Oct. 22:** Assortment Optimization: Revenue Ordering and Beyond
+    * Lecture notes: [[Lec 17]](/docs/ORIE4154F26/files/ORIE4154_Lecture17.pdf)
+    * Suggested Reading:
+        * Berbeglia–Joret (2017) [[paper]][Berbeglia–Joret]
 
 <!--
 *   **Upcoming:** Choice models, substitution, and MNL assortment optimization
