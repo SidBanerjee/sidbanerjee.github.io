@@ -13,7 +13,7 @@ authors:
 tags:
 categories:
 date: "2026-08-24T00:00:00Z"
-lastmod: "2026-10-20T00:00:00Z"
+lastmod: "2026-10-27T00:00:00Z"
 featured: false
 draft: false
 
@@ -206,14 +206,36 @@ PROMISING ARCHIVAL MATERIALS:
   labeled as planned for October 15.
 -->
 
-### Unit 4: Auctions, Game Theory, and Mechanisms
+### Unit 4: Mechanism Design and Auctions
 
-The remaining sequence is tentative; topics and their allocation across class meetings may change.
+The entire remaining sequence is tentative; dates and topics may change.
 
-- Posted prices versus auctions
-- Game theory, auction formats, and strategic bidding
-- Truthful allocation in single-parameter environments and Myerson's lemma
-- Monopoly reserves and simple near-optimal auctions
+*   **Lecture 18 — Oct. 27:** Mechanism Design: Truthfulness, Efficiency, and VCG
+    * Lecture notes: [[Lec 18]](/docs/ORIE4154F26/files/ORIE4154_Lecture18.pdf)
+    * Suggested Reading:
+        * Roughgarden, §§2.4–2.5 and §§7.1–7.3 [[Roughgarden]][Roughgarden]
+        * Optional: Karlin–Peres, Chs. 15–16 [[Karlin–Peres]][Karlin–Peres]
+
+*   **Lecture 19 — Oct. 29:** Single-Parameter Mechanisms: Monotonicity and Threshold Payments
+    * Lecture notes: [[Lec 19]](/docs/ORIE4154F26/files/ORIE4154_Lecture19.pdf)
+    * Suggested Reading:
+        * Roughgarden, §§3.1–3.3 [[Roughgarden]][Roughgarden]
+
+*   **Lecture 20 — Nov. 3:** Myerson's Lemma and the Payment Identity
+    * Lecture notes: [[Lec 20]](/docs/ORIE4154F26/files/ORIE4154_Lecture20.pdf)
+    * Suggested Reading:
+        * Roughgarden, §§3.3–3.5 [[Roughgarden]][Roughgarden]
+
+*   **Lecture 21 — Nov. 5:** Optimal Auctions: Virtual Values and Reserves
+    * Lecture notes: [[Lec 21]](/docs/ORIE4154F26/files/ORIE4154_Lecture21.pdf)
+    * Suggested Reading:
+        * Roughgarden, §§5.1–5.3 [[Roughgarden]][Roughgarden]
+
+*   **Lecture 22 — Nov. 10:** Simple versus Optimal Auctions: Revenue Equivalence and Bulow–Klemperer
+    * Lecture notes: [[Lec 22]](/docs/ORIE4154F26/files/ORIE4154_Lecture22.pdf)
+    * Suggested Reading:
+        * Roughgarden, §6.1 and §§6.3–6.4 [[Roughgarden]][Roughgarden]
+        * Karlin–Peres, §§14.4 and 14.10 [[Karlin–Peres]][Karlin–Peres]
 
 <!--
 PROMISING ARCHIVAL MATERIALS:
@@ -226,9 +248,20 @@ PROMISING ARCHIVAL MATERIALS:
 
 ### Unit 5: Segmentation and Richer Pricing
 
-- Observable and hidden customer types: segmentation and screening
-- Menus and self-selection: versioning and nonlinear pricing
-- Multidimensional values: bundling and multi-product pricing
+*   **Lecture 23 — Nov. 12:** Observable and Hidden Types: Segmentation and Screening
+    * Lecture notes: [Lec 23 — forthcoming] <!-- TODO: add Lecture 23 PDF URL after publication. -->
+    * Suggested Reading:
+        * Vohra, §§6.1 and 6.2.1 [[V&L]][Vohra]
+
+*   **Lecture 24 — Nov. 17:** Menus, Self-Selection, and Nonlinear Pricing
+    * Lecture notes: [Lec 24 — forthcoming] <!-- TODO: add Lecture 24 PDF URL after publication. -->
+    * Suggested Reading:
+        * Vohra, §§6.2.1 and 6.7.3 [[V&L]][Vohra]
+
+*   **Lecture 25 — Nov. 19:** Bundling and Multidimensional Values
+    * Lecture notes: [Lec 25 — forthcoming] <!-- TODO: add Lecture 25 PDF URL after publication. -->
+    * Suggested Reading:
+        * Vohra, §§6.2.2 and 6.7.2 [[V&L]][Vohra]
 
 <!--
 EDITORIAL NOTE:
@@ -236,11 +269,12 @@ EDITORIAL NOTE:
   new or substantially updated material.
 -->
 
-### Unit 6: Allocation, Competition, and Information
+### Unit 6: Multi-Item Allocation and Mechanisms
 
-- Multi-item allocation, combinatorial auctions, and VCG
-- Pricing under competition
-- Adverse selection, reputation, and information in markets
+*   **Lecture 26 — Nov. 24:** Combinatorial Allocation: Winner Determination and Computational Challenges
+    * Lecture notes: [Lec 26 — forthcoming] <!-- TODO: add Lecture 26 PDF URL after publication. -->
+    * Suggested Reading:
+        * Roughgarden, §7.3 and §8.4 [[Roughgarden]][Roughgarden]
 
 *Nov. 26: Thanksgiving Break — no class*
 
@@ -252,9 +286,16 @@ EDITORIAL NOTE:
 
 ### Unit 7: Matching, Platforms, and Synthesis
 
-- Matching and markets without money
-- Platforms and two-sided markets
-- Course synthesis and review
+*   **Lecture 27 — Dec. 1:** Matching and Markets Without Money
+    * Lecture notes: [Lec 27 — forthcoming] <!-- TODO: add Lecture 27 PDF URL after publication. -->
+    * Suggested Reading:
+        * Karlin–Peres, §§10.1–10.3 [[Karlin–Peres]][Karlin–Peres]
+        * Roughgarden, §§10.2–10.3 [[Roughgarden]][Roughgarden]
+
+*   **Lecture 28 — Dec. 3:** Two-Sided Platforms and Course Synthesis
+    * Lecture notes: [Lec 28 — forthcoming] <!-- TODO: add Lecture 28 PDF URL after publication. -->
+    * Suggested Reading:
+        * Optional: Vohra, Ch. 8 [[V&L]][Vohra]; Roughgarden, §1.1 [[Roughgarden]][Roughgarden]
 
 <!--
 PROMISING ARCHIVAL MATERIALS:

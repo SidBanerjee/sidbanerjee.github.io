@@ -275,15 +275,67 @@ PROMISING ARCHIVAL MATERIALS:
   labeled as planned for October 15.
 --&gt;
 
-&lt;h3 id=&#34;unit-4-auctions-game-theory-and-mechanisms&#34;&gt;Unit 4: Auctions, Game Theory, and Mechanisms&lt;/h3&gt;
+&lt;h3 id=&#34;unit-4-mechanism-design-and-auctions&#34;&gt;Unit 4: Mechanism Design and Auctions&lt;/h3&gt;
 
-&lt;p&gt;The remaining sequence is tentative; topics and their allocation across class meetings may change.&lt;/p&gt;
+&lt;p&gt;The entire remaining sequence is tentative; dates and topics may change.&lt;/p&gt;
 
 &lt;ul&gt;
-&lt;li&gt;Posted prices versus auctions&lt;/li&gt;
-&lt;li&gt;Game theory, auction formats, and strategic bidding&lt;/li&gt;
-&lt;li&gt;Truthful allocation in single-parameter environments and Myerson&amp;rsquo;s lemma&lt;/li&gt;
-&lt;li&gt;Monopoly reserves and simple near-optimal auctions&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 18 — Oct. 27:&lt;/strong&gt; Mechanism Design: Truthfulness, Efficiency, and VCG&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture18.pdf&#34;&gt;[Lec 18]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §§2.4–2.5 and §§7.1–7.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Optional: Karlin–Peres, Chs. 15–16 &lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;Karlin–Peres&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 19 — Oct. 29:&lt;/strong&gt; Single-Parameter Mechanisms: Monotonicity and Threshold Payments&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture19.pdf&#34;&gt;[Lec 19]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §§3.1–3.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 20 — Nov. 3:&lt;/strong&gt; Myerson&amp;rsquo;s Lemma and the Payment Identity&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture20.pdf&#34;&gt;[Lec 20]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §§3.3–3.5 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 21 — Nov. 5:&lt;/strong&gt; Optimal Auctions: Virtual Values and Reserves&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture21.pdf&#34;&gt;[Lec 21]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §§5.1–5.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 22 — Nov. 10:&lt;/strong&gt; Simple versus Optimal Auctions: Revenue Equivalence and Bulow–Klemperer&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: &lt;a href=&#34;https://sidbanerjee.orie.cornell.edu/docs/ORIE4154F26/files/ORIE4154_Lecture22.pdf&#34;&gt;[Lec 22]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §6.1 and §§6.3–6.4 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Karlin–Peres, §§14.4 and 14.10 &lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;Karlin–Peres&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;!--
@@ -298,9 +350,38 @@ PROMISING ARCHIVAL MATERIALS:
 &lt;h3 id=&#34;unit-5-segmentation-and-richer-pricing&#34;&gt;Unit 5: Segmentation and Richer Pricing&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;Observable and hidden customer types: segmentation and screening&lt;/li&gt;
-&lt;li&gt;Menus and self-selection: versioning and nonlinear pricing&lt;/li&gt;
-&lt;li&gt;Multidimensional values: bundling and multi-product pricing&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 23 — Nov. 12:&lt;/strong&gt; Observable and Hidden Types: Segmentation and Screening&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 23 — forthcoming] &lt;!-- TODO: add Lecture 23 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Vohra, §§6.1 and 6.2.1 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 24 — Nov. 17:&lt;/strong&gt; Menus, Self-Selection, and Nonlinear Pricing&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 24 — forthcoming] &lt;!-- TODO: add Lecture 24 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Vohra, §§6.2.1 and 6.7.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 25 — Nov. 19:&lt;/strong&gt; Bundling and Multidimensional Values&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 25 — forthcoming] &lt;!-- TODO: add Lecture 25 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Vohra, §§6.2.2 and 6.7.2 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;!--
@@ -309,12 +390,19 @@ EDITORIAL NOTE:
   new or substantially updated material.
 --&gt;
 
-&lt;h3 id=&#34;unit-6-allocation-competition-and-information&#34;&gt;Unit 6: Allocation, Competition, and Information&lt;/h3&gt;
+&lt;h3 id=&#34;unit-6-multi-item-allocation-and-mechanisms&#34;&gt;Unit 6: Multi-Item Allocation and Mechanisms&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;Multi-item allocation, combinatorial auctions, and VCG&lt;/li&gt;
-&lt;li&gt;Pricing under competition&lt;/li&gt;
-&lt;li&gt;Adverse selection, reputation, and information in markets&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lecture 26 — Nov. 24:&lt;/strong&gt; Combinatorial Allocation: Winner Determination and Computational Challenges
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 26 — forthcoming] &lt;!-- TODO: add Lecture 26 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Roughgarden, §7.3 and §8.4 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;&lt;em&gt;Nov. 26: Thanksgiving Break — no class&lt;/em&gt;&lt;/p&gt;
@@ -328,9 +416,28 @@ EDITORIAL NOTE:
 &lt;h3 id=&#34;unit-7-matching-platforms-and-synthesis&#34;&gt;Unit 7: Matching, Platforms, and Synthesis&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;Matching and markets without money&lt;/li&gt;
-&lt;li&gt;Platforms and two-sided markets&lt;/li&gt;
-&lt;li&gt;Course synthesis and review&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 27 — Dec. 1:&lt;/strong&gt; Matching and Markets Without Money&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 27 — forthcoming] &lt;!-- TODO: add Lecture 27 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Karlin–Peres, §§10.1–10.3 &lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;Karlin–Peres&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Roughgarden, §§10.2–10.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 28 — Dec. 3:&lt;/strong&gt; Two-Sided Platforms and Course Synthesis&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 28 — forthcoming] &lt;!-- TODO: add Lecture 28 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Optional: Vohra, Ch. 8 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;; Roughgarden, §1.1 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;!--
