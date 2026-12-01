@@ -251,12 +251,12 @@ PROMISING ARCHIVAL MATERIALS:
 ### Unit 5: Screening and Price Discrimination
 
 *   **Lecture 24 — Nov. 17:** Screening and Price Discrimination: Buy-It-Now or Take-a-Chance
-    * Lecture notes: [Lec 24 — forthcoming] <!-- TODO: add Lecture 24 PDF URL after publication. -->
+    * Lecture notes: [[Lec 24]](/docs/ORIE4154F26/files/ORIE4154_Lecture24.pdf)
     * Suggested Reading:
         * Celis, Lewis, Mobius, and Nazerzadeh, *Buy-It-Now or Take-a-Chance: Price Discrimination Through Randomized Auctions* [[paper]](https://www.markusmobius.org/publications/buy-it-now-or-take-chance-simple-sequential-screening-mechanism)
 
 *   **Lecture 25 — Nov. 19:** Screening and the Limits of Price Discrimination
-    * Lecture notes: [Lec 25 — forthcoming] <!-- TODO: add Lecture 25 PDF URL after publication. -->
+    * Lecture notes: [[Lec 25]](/docs/ORIE4154F26/files/ORIE4154_Lecture25.pdf)
     * Suggested Reading:
         * Bergemann, Brooks, and Morris (2015), *The Limits of Price Discrimination* [[paper]](https://www.benjaminbrooks.net/downloads/bbm_limits.pdf)
 
@@ -279,7 +279,7 @@ EDITORIAL NOTE:
 ### Unit 6: Competition and Platforms
 
 *   **Lecture 26 — Dec. 1:** Pricing Under Competition: Bertrand, Differentiation, and Price Cycles
-    * Lecture notes: [Lec 26 — forthcoming] <!-- TODO: add correctly numbered Lecture 26 PDF URL after publication. -->
+    * Lecture notes: [[Lec 26]](/docs/ORIE4154F26/files/ORIE4154_Lecture26.pdf)
     * Suggested Reading:
         * Vohra and Krishnamurthi, *Principles of Pricing*, Ch. 7 (selected sections) [[V&L]][Vohra]
 
