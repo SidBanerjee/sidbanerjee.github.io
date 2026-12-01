@@ -13,7 +13,7 @@ authors:
 tags:
 categories:
 date: "2026-08-24T00:00:00Z"
-lastmod: "2026-10-27T00:00:00Z"
+lastmod: "2026-12-01T00:00:00Z"
 featured: false
 draft: false
 
@@ -208,8 +208,6 @@ PROMISING ARCHIVAL MATERIALS:
 
 ### Unit 4: Mechanism Design and Auctions
 
-The entire remaining sequence is tentative; dates and topics may change.
-
 *   **Lecture 18 — Oct. 27:** Mechanism Design: Truthfulness, Efficiency, and VCG
     * Lecture notes: [[Lec 18]](/docs/ORIE4154F26/files/ORIE4154_Lecture18.pdf)
     * Suggested Reading:
@@ -246,22 +244,21 @@ PROMISING ARCHIVAL MATERIALS:
 - Auction formats, equilibrium, and market-thickness results need expanded material.
 -->
 
-### Unit 5: Segmentation and Richer Pricing
-
-*   **Lecture 23 — Nov. 12:** Observable and Hidden Types: Segmentation and Screening
+*   **Lecture 23 — Nov. 12:** Multi-Parameter Mechanisms and Extensions of Myerson
+    * Topics: multi-parameter valuations, limits and extensions of single-parameter Myerson theory, and multi-item mechanism design
     * Lecture notes: [Lec 23 — forthcoming] <!-- TODO: add Lecture 23 PDF URL after publication. -->
-    * Suggested Reading:
-        * Vohra, §§6.1 and 6.2.1 [[V&L]][Vohra]
 
-*   **Lecture 24 — Nov. 17:** Menus, Self-Selection, and Nonlinear Pricing
+### Unit 5: Screening and Price Discrimination
+
+*   **Lecture 24 — Nov. 17:** Screening and Price Discrimination: Buy-It-Now or Take-a-Chance
     * Lecture notes: [Lec 24 — forthcoming] <!-- TODO: add Lecture 24 PDF URL after publication. -->
     * Suggested Reading:
-        * Vohra, §§6.2.1 and 6.7.3 [[V&L]][Vohra]
+        * Celis, Lewis, Mobius, and Nazerzadeh, *Buy-It-Now or Take-a-Chance: Price Discrimination Through Randomized Auctions* [[paper]](https://www.markusmobius.org/publications/buy-it-now-or-take-chance-simple-sequential-screening-mechanism)
 
-*   **Lecture 25 — Nov. 19:** Bundling and Multidimensional Values
+*   **Lecture 25 — Nov. 19:** Screening and the Limits of Price Discrimination
     * Lecture notes: [Lec 25 — forthcoming] <!-- TODO: add Lecture 25 PDF URL after publication. -->
     * Suggested Reading:
-        * Vohra, §§6.2.2 and 6.7.2 [[V&L]][Vohra]
+        * Bergemann, Brooks, and Morris (2015), *The Limits of Price Discrimination* [[paper]](https://www.benjaminbrooks.net/downloads/bbm_limits.pdf)
 
 <!--
 EDITORIAL NOTE:
@@ -269,14 +266,9 @@ EDITORIAL NOTE:
   new or substantially updated material.
 -->
 
-### Unit 6: Multi-Item Allocation and Mechanisms
+*Nov. 24 — No class*
 
-*   **Lecture 26 — Nov. 24:** Combinatorial Allocation: Winner Determination and Computational Challenges
-    * Lecture notes: [Lec 26 — forthcoming] <!-- TODO: add Lecture 26 PDF URL after publication. -->
-    * Suggested Reading:
-        * Roughgarden, §7.3 and §8.4 [[Roughgarden]][Roughgarden]
-
-*Nov. 26: Thanksgiving Break — no class*
+*Nov. 26 — Thanksgiving Break: No class*
 
 <!--
 EDITORIAL NOTE:
@@ -284,18 +276,17 @@ EDITORIAL NOTE:
   new or substantially updated material relative to the 2017 course.
 -->
 
-### Unit 7: Matching, Platforms, and Synthesis
+### Unit 6: Competition and Platforms
 
-*   **Lecture 27 — Dec. 1:** Matching and Markets Without Money
+*   **Lecture 26 — Dec. 1:** Pricing Under Competition: Bertrand, Differentiation, and Price Cycles
+    * Lecture notes: [Lec 26 — forthcoming] <!-- TODO: add correctly numbered Lecture 26 PDF URL after publication. -->
+    * Suggested Reading:
+        * Vohra and Krishnamurthi, *Principles of Pricing*, Ch. 7 (selected sections) [[V&L]][Vohra]
+
+*   **Lecture 27 — Dec. 3 (tentative):** Two-Sided Platforms and Course Synthesis
     * Lecture notes: [Lec 27 — forthcoming] <!-- TODO: add Lecture 27 PDF URL after publication. -->
     * Suggested Reading:
-        * Karlin–Peres, §§10.1–10.3 [[Karlin–Peres]][Karlin–Peres]
-        * Roughgarden, §§10.2–10.3 [[Roughgarden]][Roughgarden]
-
-*   **Lecture 28 — Dec. 3:** Two-Sided Platforms and Course Synthesis
-    * Lecture notes: [Lec 28 — forthcoming] <!-- TODO: add Lecture 28 PDF URL after publication. -->
-    * Suggested Reading:
-        * Optional: Vohra, Ch. 8 [[V&L]][Vohra]; Roughgarden, §1.1 [[Roughgarden]][Roughgarden]
+        * Optional: Vohra, Ch. 8 [[V&L]][Vohra]
 
 <!--
 PROMISING ARCHIVAL MATERIALS:
@@ -303,7 +294,7 @@ PROMISING ARCHIVAL MATERIALS:
   terminology, references, and notation.
 - `Wrapup.pdf` is better treated as an instructor planning resource; the final
   synthesis should reflect the actual Fall 2026 sequence.
-- Matching and the integrated platform case require new material.
+- The integrated platform case requires new material.
 -->
 
 Possible extensions, as time permits, include overbooking, finite-inventory dynamic pricing, proper scoring rules, censored-demand estimation, multi-parameter revenue maximization, and auction extensions.

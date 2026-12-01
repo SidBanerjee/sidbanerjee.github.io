@@ -277,8 +277,6 @@ PROMISING ARCHIVAL MATERIALS:
 
 &lt;h3 id=&#34;unit-4-mechanism-design-and-auctions&#34;&gt;Unit 4: Mechanism Design and Auctions&lt;/h3&gt;
 
-&lt;p&gt;The entire remaining sequence is tentative; dates and topics may change.&lt;/p&gt;
-
 &lt;ul&gt;
 &lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 18 — Oct. 27:&lt;/strong&gt; Mechanism Design: Truthfulness, Efficiency, and VCG&lt;/p&gt;
 
@@ -347,39 +345,37 @@ PROMISING ARCHIVAL MATERIALS:
 - Auction formats, equilibrium, and market-thickness results need expanded material.
 --&gt;
 
-&lt;h3 id=&#34;unit-5-segmentation-and-richer-pricing&#34;&gt;Unit 5: Segmentation and Richer Pricing&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Lecture 23 — Nov. 12:&lt;/strong&gt; Multi-Parameter Mechanisms and Extensions of Myerson
 
 &lt;ul&gt;
-&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 23 — Nov. 12:&lt;/strong&gt; Observable and Hidden Types: Segmentation and Screening&lt;/p&gt;
-
-&lt;ul&gt;
+&lt;li&gt;Topics: multi-parameter valuations, limits and extensions of single-parameter Myerson theory, and multi-item mechanism design&lt;/li&gt;
 &lt;li&gt;Lecture notes: [Lec 23 — forthcoming] &lt;!-- TODO: add Lecture 23 PDF URL after publication. --&gt;&lt;/li&gt;
-&lt;li&gt;Suggested Reading:
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&#34;unit-5-screening-and-price-discrimination&#34;&gt;Unit 5: Screening and Price Discrimination&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;Vohra, §§6.1 and 6.2.1 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-
-&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 24 — Nov. 17:&lt;/strong&gt; Menus, Self-Selection, and Nonlinear Pricing&lt;/p&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 24 — Nov. 17:&lt;/strong&gt; Screening and Price Discrimination: Buy-It-Now or Take-a-Chance&lt;/p&gt;
 
 &lt;ul&gt;
 &lt;li&gt;Lecture notes: [Lec 24 — forthcoming] &lt;!-- TODO: add Lecture 24 PDF URL after publication. --&gt;&lt;/li&gt;
 &lt;li&gt;Suggested Reading:
 
 &lt;ul&gt;
-&lt;li&gt;Vohra, §§6.2.1 and 6.7.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Celis, Lewis, Mobius, and Nazerzadeh, &lt;em&gt;Buy-It-Now or Take-a-Chance: Price Discrimination Through Randomized Auctions&lt;/em&gt; &lt;a href=&#34;https://www.markusmobius.org/publications/buy-it-now-or-take-chance-simple-sequential-screening-mechanism&#34; target=&#34;_blank&#34;&gt;[paper]&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 
-&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 25 — Nov. 19:&lt;/strong&gt; Bundling and Multidimensional Values&lt;/p&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 25 — Nov. 19:&lt;/strong&gt; Screening and the Limits of Price Discrimination&lt;/p&gt;
 
 &lt;ul&gt;
 &lt;li&gt;Lecture notes: [Lec 25 — forthcoming] &lt;!-- TODO: add Lecture 25 PDF URL after publication. --&gt;&lt;/li&gt;
 &lt;li&gt;Suggested Reading:
 
 &lt;ul&gt;
-&lt;li&gt;Vohra, §§6.2.2 and 6.7.2 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bergemann, Brooks, and Morris (2015), &lt;em&gt;The Limits of Price Discrimination&lt;/em&gt; &lt;a href=&#34;https://www.benjaminbrooks.net/downloads/bbm_limits.pdf&#34; target=&#34;_blank&#34;&gt;[paper]&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
@@ -390,22 +386,9 @@ EDITORIAL NOTE:
   new or substantially updated material.
 --&gt;
 
-&lt;h3 id=&#34;unit-6-multi-item-allocation-and-mechanisms&#34;&gt;Unit 6: Multi-Item Allocation and Mechanisms&lt;/h3&gt;
+&lt;p&gt;&lt;em&gt;Nov. 24 — No class&lt;/em&gt;&lt;/p&gt;
 
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Lecture 26 — Nov. 24:&lt;/strong&gt; Combinatorial Allocation: Winner Determination and Computational Challenges
-
-&lt;ul&gt;
-&lt;li&gt;Lecture notes: [Lec 26 — forthcoming] &lt;!-- TODO: add Lecture 26 PDF URL after publication. --&gt;&lt;/li&gt;
-&lt;li&gt;Suggested Reading:
-
-&lt;ul&gt;
-&lt;li&gt;Roughgarden, §7.3 and §8.4 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;em&gt;Nov. 26: Thanksgiving Break — no class&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Nov. 26 — Thanksgiving Break: No class&lt;/em&gt;&lt;/p&gt;
 
 &lt;!--
 EDITORIAL NOTE:
@@ -413,29 +396,28 @@ EDITORIAL NOTE:
   new or substantially updated material relative to the 2017 course.
 --&gt;
 
-&lt;h3 id=&#34;unit-7-matching-platforms-and-synthesis&#34;&gt;Unit 7: Matching, Platforms, and Synthesis&lt;/h3&gt;
+&lt;h3 id=&#34;unit-6-competition-and-platforms&#34;&gt;Unit 6: Competition and Platforms&lt;/h3&gt;
 
 &lt;ul&gt;
-&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 27 — Dec. 1:&lt;/strong&gt; Matching and Markets Without Money&lt;/p&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 26 — Dec. 1:&lt;/strong&gt; Pricing Under Competition: Bertrand, Differentiation, and Price Cycles&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Lecture notes: [Lec 26 — forthcoming] &lt;!-- TODO: add correctly numbered Lecture 26 PDF URL after publication. --&gt;&lt;/li&gt;
+&lt;li&gt;Suggested Reading:
+
+&lt;ul&gt;
+&lt;li&gt;Vohra and Krishnamurthi, &lt;em&gt;Principles of Pricing&lt;/em&gt;, Ch. 7 (selected sections) &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 27 — Dec. 3 (tentative):&lt;/strong&gt; Two-Sided Platforms and Course Synthesis&lt;/p&gt;
 
 &lt;ul&gt;
 &lt;li&gt;Lecture notes: [Lec 27 — forthcoming] &lt;!-- TODO: add Lecture 27 PDF URL after publication. --&gt;&lt;/li&gt;
 &lt;li&gt;Suggested Reading:
 
 &lt;ul&gt;
-&lt;li&gt;Karlin–Peres, §§10.1–10.3 &lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf&#34; target=&#34;_blank&#34;&gt;Karlin–Peres&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Roughgarden, §§10.2–10.3 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/li&gt;
-
-&lt;li&gt;&lt;p&gt;&lt;strong&gt;Lecture 28 — Dec. 3:&lt;/strong&gt; Two-Sided Platforms and Course Synthesis&lt;/p&gt;
-
-&lt;ul&gt;
-&lt;li&gt;Lecture notes: [Lec 28 — forthcoming] &lt;!-- TODO: add Lecture 28 PDF URL after publication. --&gt;&lt;/li&gt;
-&lt;li&gt;Suggested Reading:
-
-&lt;ul&gt;
-&lt;li&gt;Optional: Vohra, Ch. 8 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;; Roughgarden, §1.1 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;&lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15983282&#34; target=&#34;_blank&#34;&gt;Roughgarden&lt;/a&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Optional: Vohra, Ch. 8 &lt;a href=&#34;https://catalog.library.cornell.edu/catalog/15183141&#34; target=&#34;_blank&#34;&gt;[V&amp;amp;L]&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;&lt;/li&gt;
 &lt;/ul&gt;
@@ -446,7 +428,7 @@ PROMISING ARCHIVAL MATERIALS:
   terminology, references, and notation.
 - `Wrapup.pdf` is better treated as an instructor planning resource; the final
   synthesis should reflect the actual Fall 2026 sequence.
-- Matching and the integrated platform case require new material.
+- The integrated platform case requires new material.
 --&gt;
 
 &lt;p&gt;Possible extensions, as time permits, include overbooking, finite-inventory dynamic pricing, proper scoring rules, censored-demand estimation, multi-parameter revenue maximization, and auction extensions.&lt;/p&gt;
